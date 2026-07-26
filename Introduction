@@ -1,0 +1,28 @@
+Introduction:-
+
+Reference Books-Navathe,Korth,Raghuram Krishnan
+
+what is Data?
+can be stored/collection of information.
+
+What is Database?
+.Collection of interrelated data.
+.stored in form of tables.
+.can be of any size and varying complexity.
+
+What is DBMS?
+Software package to help to manage database.
+
+History:-
+1960-Network Model
+1970-IBM DBMS-using herarichal model
+1980-Ecode-Relational model
+
+
+Database Design Process-
+Requirement Analysis--Conceptual Design--Logical Design
+
+Data Models:-
+Set of rules,conventions to represent or manage the data
+
+
