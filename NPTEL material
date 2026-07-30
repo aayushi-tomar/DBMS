@@ -6,3 +6,28 @@ DBMS:
 . visualize data
 . access query data
 . update (manipulate) data
+
+
+ Advantages of DBMS:-
+. Redundancy/Inconsistency
+. Data isolation
+. Data Integrity
+. Atomicity of operations
+. Concurrency(multiple operations can take place)
+. Security
+
+
+Relaational Data Model:-
+. Attribute:- Name, Domain, Atomic
+
+Realtion Schema:- 
+Address Schema = (name, city, street)
+
+tuple:- Row
+Attribute:- Column
+
+
+
+
+
+
