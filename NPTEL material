@@ -26,6 +26,24 @@ Address Schema = (name, city, street)
 tuple:- Row
 Attribute:- Column
 
+Keys:-
+. Super key:- unique tuples for all possible relations
+. Candidate Key:- Minimal superkey 
+. Primary Key:- 
+. Foreign Key:- 
+
+Relational Algebra:- 
+six basic operators-
+. Select
+. Project
+. Union
+. Set Difference
+. Cratesian Product
+. Rename
+
+Select:- 
+
+
 
 
 
